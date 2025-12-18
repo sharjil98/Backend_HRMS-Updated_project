@@ -93,7 +93,7 @@ public class EmployeeController {
     ) {
         return ResponseEntity.ok(employeeService.filterEmployees(status, department, employmentType));
     }
-
+//// start working on code optimazation
 
     @GetMapping("/manager/{managerId}")
     @PreAuthorize("hasRole('MANAGER')")
